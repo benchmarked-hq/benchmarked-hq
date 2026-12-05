@@ -16,7 +16,7 @@ pip install falseok
 
 ## Web data tools, held to the same rule
 
-**10 live on the Apify Store. 31 more are built, measured and waiting their turn.** They go public in small batches, each one only after its numbers are in. Which ones come next stays a surprise.
+**10 of 41 are live on the Apify Store. The other 31 are built, measured and waiting their turn.** A few more go public every evening, each one only after its numbers are in. Which ones? Watch this space.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/horizon-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/horizon-light.png" alt="Benchmarked. Under the line: one bar per actor, our price against the most used alternative" width="920"></picture></p>
 
