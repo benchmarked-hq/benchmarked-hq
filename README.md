@@ -2,17 +2,19 @@
 
 ## Our main project: [falseok](https://github.com/benchmarked-hq/falseok)
 
-**Catch the 200 OK that isn't.** An open-source Python library that tells you when a scraped page that came back `200 OK` is really a block, a login wall or an empty shell, and when today's dataset quietly broke.
+**Catch the 200 OK that isn't.** An open-source library, for Python and JavaScript, that tells you when a scraped page that came back `200 OK` is really a block, a login wall or an empty shell, and when today's dataset quietly broke.
 
 - **2.0% wrong verdicts** on 4,200 fresh pages. The next best of 12 tools: 7.5%.
-- **1.63 ms a page.** Pure Python, zero dependencies, MIT.
+- **1.63 ms a page.** Pure Python, zero dependencies, MIT. The npm package gives the same verdicts.
+- **We use it ourselves:** every tool below runs it on each page and API answer it reads, and saves the counts with the run.
 - It detects blocks. It never tries to get around them.
 
 ```bash
-pip install falseok
+pip install falseok     # Python
+npm install falseok     # JavaScript
 ```
 
-**[The repository](https://github.com/benchmarked-hq/falseok)** · **[How it works, with the full benchmark](https://benchmarked.website/falseok/)** · **[PyPI](https://pypi.org/project/falseok/)**
+**[The repository](https://github.com/benchmarked-hq/falseok)** · **[How it works, with the full benchmark](https://benchmarked.website/falseok/)** · **[PyPI](https://pypi.org/project/falseok/)** · **[npm](https://www.npmjs.com/package/falseok)**
 
 ## Web data tools, held to the same rule
 
