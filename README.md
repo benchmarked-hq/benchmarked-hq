@@ -34,7 +34,7 @@ pip install scrapeoff
 
 ## Web data tools, held to the same rule
 
-**29 of 42 are live on the Apify Store. The other 13 are built, measured and waiting their turn.** A few more go public every evening, each one only after its numbers are in. Which ones? Watch this space.
+**34 of 42 are live on the Apify Store. The other 8 are built, measured and waiting their turn.** A few more go public every evening, each one only after its numbers are in. Which ones? Watch this space.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/horizon-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/horizon-light.png" alt="Benchmarked. Under the line: one bar per actor, our price against the most used alternative" width="920"></picture></p>
 
@@ -43,6 +43,6 @@ We publish the test next to the claim: what we ran, when, on how many inputs, an
 
 <p><a href="https://github.com/benchmarked-hq/apify-actor-examples#find-an-actor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/categories-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/categories-light.png" alt="What we scrape: actors per category, with the median price gap to the most used alternative" width="920"></picture></a></p>
 
-**[All 29 actors on the Apify Store](https://apify.com/benchmarked)** · **[Copy-paste examples in curl, Python and JavaScript](https://github.com/benchmarked-hq/apify-actor-examples)** · **[benchmarked.website](https://benchmarked.website)**
+**[All 34 actors on the Apify Store](https://apify.com/benchmarked)** · **[Copy-paste examples in curl, Python and JavaScript](https://github.com/benchmarked-hq/apify-actor-examples)** · **[benchmarked.website](https://benchmarked.website)**
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/measure-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/benchmarked-hq/main/assets/measure-light.png" alt="How we measure: real runs, same yardstick, losses included, limits listed" width="920"></picture></p>
