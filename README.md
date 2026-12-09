@@ -18,7 +18,7 @@ npm install falseok     # JavaScript
 
 ## Our second open-source tool: [scrapeoff](https://github.com/benchmarked-hq/scrapeoff)
 
-<p><a href="https://github.com/benchmarked-hq/scrapeoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-light.png" alt="scrapeoff: same inputs, same rules, one scoreboard" width="920"></picture></a></p>
+<p><a href="https://github.com/benchmarked-hq/scrapeoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-dark.svg"><img src="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-light.svg" alt="scrapeoff: same inputs, same rules, one scoreboard" width="920"></picture></a></p>
 
 **Put your scrapers in a scrapeoff.** It runs several scrapers on the same inputs, reads every row they bring back, and grades each one from A to F, with a README badge and a CI check that fails the day one gets worse.
 
