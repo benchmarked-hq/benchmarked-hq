@@ -16,6 +16,22 @@ npm install falseok     # JavaScript
 
 **[The repository](https://github.com/benchmarked-hq/falseok)** · **[How it works, with the full benchmark](https://benchmarked.website/falseok/)** · **[PyPI](https://pypi.org/project/falseok/)** · **[npm](https://www.npmjs.com/package/falseok)**
 
+## Our second open-source tool: [scrapeoff](https://github.com/benchmarked-hq/scrapeoff)
+
+<p><a href="https://github.com/benchmarked-hq/scrapeoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/scrapeoff/main/docs/poze/hero-light.png" alt="scrapeoff: same inputs, same rules, one scoreboard" width="920"></picture></a></p>
+
+**Put your scrapers in a scrapeoff.** It runs several scrapers on the same inputs, reads every row they bring back, and grades each one from A to F, with a README badge and a CI check that fails the day one gets worse.
+
+- **99.6% of fake rows caught** on a set built after the rules were frozen (224 of 225), with 1 false alarm in 4,145 real rows. The fake rows are judged by falseok.
+- **Any scraper:** a program that prints JSON, or an actor on Apify, whose billed cost is read back from Apify.
+- **100 of 100 forged reports rejected** by `scrapeoff verify`, which recomputes every grade from the saved rows.
+
+```bash
+pip install scrapeoff
+```
+
+**[The repository](https://github.com/benchmarked-hq/scrapeoff)** · **[The scoreboard page](https://benchmarked.website/scrapeoff/)** · **[PyPI](https://pypi.org/project/scrapeoff/)** · **[GitHub Action](https://github.com/benchmarked-hq/scrapeoff-action)**
+
 ## Web data tools, held to the same rule
 
 **29 of 42 are live on the Apify Store. The other 13 are built, measured and waiting their turn.** A few more go public every evening, each one only after its numbers are in. Which ones? Watch this space.
